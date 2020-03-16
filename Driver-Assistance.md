@@ -19,3 +19,4 @@ Abstract—Developing countries like India needs a significant improvement in in
 
 [2](http://www.ijircce.com/upload/2017/iccstar/20_O029.pdf)
 [3](https://ieeexplore.ieee.org/abstract/document/7754222)
+[Number Plate detection](http://openaccess.thecvf.com/content_ECCV_2018/papers/Zhenbo_Xu_Towards_End-to-End_License_ECCV_2018_paper.pdf)
