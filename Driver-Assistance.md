@@ -20,3 +20,9 @@ Abstract—Developing countries like India needs a significant improvement in in
 [2](http://www.ijircce.com/upload/2017/iccstar/20_O029.pdf)
 [3](https://ieeexplore.ieee.org/abstract/document/7754222)
 [Number Plate detection](http://openaccess.thecvf.com/content_ECCV_2018/papers/Zhenbo_Xu_Towards_End-to-End_License_ECCV_2018_paper.pdf)
+[Smart highway Toll detection](https://www.ijitee.org/wp-content/uploads/papers/v8i5s/ES3456018319.pdf)
+
+# [Traffic Light Detection](https://software.intel.com/en-us/articles/traffic-light-detection-using-the-tensorflow-object-detection-api) 
+
+# [Traffic sign detection and recognition using OpenCV](https://ieeexplore.ieee.org/document/7033810)
+[2](https://www.pyimagesearch.com/2019/11/04/traffic-sign-classification-with-keras-and-deep-learning/)
