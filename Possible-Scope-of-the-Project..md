@@ -1,5 +1,5 @@
 Possible Scope of the project.
-1.	Police Visions
+# 1.	Police Visions
 1.	Detecting Traffic Signal and its violation.
 i.	Traffic Signal Light Detection.
 ii.	Extracting Number Plates of Vehicles.
@@ -29,7 +29,7 @@ ii.	Find the data routing path for ambulance for clearance of shortest path. Thu
 2.	Sending the signal to all the platform and synchronizing the traffic light signal.
 iii.	Construction sites would also have similar adjustments.
 
-2.	Government update on Traffic, Road Profile and Possibility of changes in the future road construction planes.
+# 2.	Government update on Traffic, Road Profile and Possibility of changes in the future road construction planes.
 1.	The road profile used for fixing the damage.
 i.	The degree and importance of the given situation based on
 1.	Usability of the road.
@@ -59,7 +59,7 @@ All these planes can be decisively made as per the history of the general road a
 a.	Decide long term effecting traffic parameters.
 b.	Averaging and cumulating that parameters to creating a predictive model for the same.
 
-3.	Time and Navigation path for traffic light control and time synchronization.
+# 3.	Time and Navigation path for traffic light control and time synchronization.
 1.	Time Management of daily travelers for a given Source and Destination to reduce traffic flow.
 i.	Getting data of all the Companies, Schools and other daily traveler's data along with path details. So that the respective organization can come together to have a distinct timing and path. Many solutions can be formulated to reduce the traffic flow. The following parameters can be considered
 1.	Time and Shift Difference.
@@ -77,14 +77,14 @@ b.	Providing a detailed cost and time analysis for the same.
 3.	Time and Cost
 a.	Merging the both parameter and having a threshold of both to consider that parameter at that much weightage.
 
-4.	Live traffic congestions
+# 4.	Live traffic congestions
 1.	Live Feeds of data and interpretation of the current traffic scenarios and the prediction of the traffic in future timing (Time change of about 1-6 hr. difference also should be shown)
 i.	Time Change would be like a parameter change keeping 15 [Changeable according to feasibility] as step sizes.
 ii.	All Ambulance and VIP movement should be updated as fast as possible as per the information reaches the authorities.
 iii.	Construction and road profile can also be a live feed. To changes paths accordingly.
 2.	Live Feed can also have an overhead algorithm for ambulance. To predict which lane can be most effectively cleared for the ambulance route to go by.
 
-5.	Crowdsourcing
+# 5.	Crowdsourcing
 1.	Some ethical and legal obligation might hinder in this application. But we can do the following without considering it as of now.
 i.	Delivery of things can be shifted as travelers picking and dropping things. Which can be synchronized and scheduled by the algorithm. [Cut cost and traffic time as well]
 1.	Time Routing algorithms 
@@ -92,15 +92,15 @@ i.	Delivery of things can be shifted as travelers picking and dropping things. W
 3.	Decision making for the routed path.
 ii.	Postal, Courier and Food Delivery Service can be synchronized for the same to minimize and eliminate the traveler involvement in the process.
 
-6.	Vehicle Diagnostic
-1.	Estimating remaining useful life of a system
-2.	Vehicle health monitoring (Fleet management)
-3.	Predictive maintenance 
-4.	Fuel trims
-5.	Remote monitoring of vehicle data (Can be used by insurance companies)
-6.	Predicting Car price depending upon its condition
-7.	Emission monitoring
-8.	Headlight Light intensity
-9.	SMS to nearest repair shop after shutdown.
+# 6.	Vehicle Diagnostic
+ 1. Estimating remaining useful life of a system
+ 2. Vehicle health monitoring (Fleet management)
+ 3. Predictive maintenance 
+ 4. Fuel trims
+ 5. Remote monitoring of vehicle data (Can be used by insurance companies)
+ 6. Predicting Car price depending upon its condition
+ 7. Emission monitoring
+ 8. Headlight Light intensity
+ 9. SMS to nearest repair shop after shutdown.
 
 
