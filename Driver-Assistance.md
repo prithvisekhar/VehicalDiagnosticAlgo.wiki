@@ -12,3 +12,7 @@ This feature uses camera in order to capture the eye movement of driver so that 
 On the top-left we have an eye that is fully open with the eye facial landmarks plotted. Then on the top-right we have an eye that is closed. The bottom then plots the eye aspect ratio over time. 
 
 As we can see, the eye aspect ratio is constant (indicating the eye is open), then rapidly drops to zero, then increases again, indicating a blink has taken place. 
+
+# Using geo fencing- Automated toll payment [Website](https://www.researchgate.net/publication/311251507_Automated_toll_collection_system_using_GPS_and_GPRS) - Code have to check
+
+Abstract—Developing countries like India needs a significant improvement in infrastructure such as Roads or Highways. Construction of  these highways  is  a  costly  affair,  which  can’t be invested by the government alone. Normally Public private partnerships are made to construct such a huge projects. The money spent on these projects can be regained by collecting toll from the passengers who use the roads.   The toll collection system, especially in India faces some problems such as long queue lines, escaping from toll plazas etc. These systems can service only 300 vehicles per hour, and if more than that number of vehicles arrive at that plaza, server traffic jams may occur.  To solve this we are proposing to create geo-fences using GPS by giving latitude and longitude of the corner of the toll plaza. By comparing the position of the vehicle and toll plaza, the owner of the vehicle can be charged from the account 
