@@ -1,4 +1,39 @@
-Possible Scope of the project.
+| Main Feature                                                    | Sub-Feature                                                             | Around the world | Various methods - Implementation  | Check Code | Implemented |
+|-----------------------------------------------------------------|-------------------------------------------------------------------------|------------------|-----------------------------------|------------|-------------|
+| Police Vision                                                   | Traffic signal & violation                                              |                  |                                   |            |             |
+|                                                                 | Lane and False parking                                                  |                  |                                   |            |             |
+|                                                                 | Helmet and seat belt detection                                          |                  |                                   |            |             |
+|                                                                 | Speed Traffic sign Violation                                            |                  |                                   |            |             |
+|                                                                 | Police notification for road held and ambulance path overlap            |                  |                                   |            |             |
+|                                                                 |                                                                         |                  |                                   |            |             |
+| Govt. Update Traffic, Road profile and future road construction | Fixing of road profiles                                                 |                  |                                   |            |             |
+|                                                                 | Traffic light timings                                                   |                  |                                   |            |             |
+|                                                                 | Long term construction plans of govt.                                   |                  |                                   |            |             |
+|                                                                 |                                                                         |                  |                                   |            |             |
+| Time and Navigation path                                        | Time management of travelers to reduce traffic flow                     |                  |                                   |            |             |
+|                                                                 | Traffic light control                                                   |                  |                                   |            |             |
+|                                                                 |  Suggesting mode of transport                                           |                  |                                   |            |             |
+|                                                                 |                                                                         |                  |                                   |            |             |
+| Live traffic congestion                                         | Prediction of traffic in future timing                                  |                  |                                   |            |             |
+|                                                                 | To predict which lane can be most effectively cleared for the ambulance |                  |                                   |            |             |
+|                                                                 |                                                                         |                  |                                   |            |             |
+| Crowdsourcing                                                   | Time routing algorithm                                                  |                  |                                   |            |             |
+|                                                                 | Shortest route algorithm                                                |                  |                                   |            |             |
+|                                                                 | Decision making of routed path                                          |                  |                                   |            |             |
+|                                                                 |                                                                         |                  |                                   |            |             |
+| Vehicle Diagnostic                                              | Remaining useful life of a system                                       |                  |                                   |            |             |
+|                                                                 | Vehicle health  monitoring                                              |                  |                                   |            |             |
+|                                                                 | Predictive maintenance                                                  |                  |                                   |            |             |
+|                                                                 | Fuel trims                                                              |                  |                                   |            |             |
+|                                                                 | Remote monitoring of data                                               |                  |                                   |            |             |
+|                                                                 | Emmision monitoring                                                     |                  |                                   |            |             |
+|                                                                 | Predicting car prices depending upon its condition                      |                  |                                   |            |             |
+|                                                                 | Headlight intensity                                                     |                  |                                   |            |             |
+|                                                                 | Alerting nearest mechanic in case of breakdown                          |                  |                                   |            |             |
+|                                                                 | Summary of car before starting the journey                              |                  |                                   |            |             |
+
+
+# Possible Scope of the project.
 # 1.	Police Visions
 1.	Detecting Traffic Signal and its violation.
   * Traffic Signal Light Detection.
