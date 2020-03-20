@@ -137,7 +137,8 @@ All these planes can be decisively made as per the history of the general road a
  5. Remote monitoring of vehicle data (Can be used by insurance companies)
  6. Predicting Car price depending upon its condition
  7. Emission monitoring
- 8. Headlight Light intensity
- 9. SMS to nearest repair shop after shutdown.
+ 8. Headlight intensity
+ 9. Alerting nearest mechanic in case of breakdown
+10. Summary of car before starting the journey
 
 
