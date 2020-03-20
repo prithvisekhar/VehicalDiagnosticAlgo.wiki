@@ -1,4 +1,4 @@
-
+# Coding Standard 
  - [ ] Variable Naming Standards:
 	 -  All the variable name should be appropriate to its functionality.
 	 -  Camel casing is used incase detail about the variable is required in the name
@@ -20,3 +20,4 @@
 	 -  .csv file which will contain list of all the dataset files path which has to be tested.
 	 - Test*.py file which will be the testing function.
 	 -  Result Folder which will have all the required graph which will have the inference of the functionality and output of the testing function.
+# Online Work Flow
