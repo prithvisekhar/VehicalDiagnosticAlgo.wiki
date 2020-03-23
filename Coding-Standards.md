@@ -26,7 +26,7 @@ Coding Standards.
  
  - [ ] Write the test function as per your function and also keep the data-set list csv in the same folder.
  - [ ]  Keep the list of dataset name in the dataset csv.
- - [ ] Put your folder name in the [Run_Pipline.py](https://github.com/prithvisekhar/VehicalDiagnosticAlgo/blob/master/Function/Run_Pipline.py "Run_Pipline.py") 
+ - [ ] Put your folder name in the [Running_Pipline.csv](https://github.com/prithvisekhar/VehicalDiagnosticAlgo/blob/master/Function/Running_Pipline.csv "Running_Pipline.csv") 
  - [ ] According to your functionality the function  will run itself and deploy the same in the following folder [https://github.com/prithvisekhar/VehicalDiagnosticAlgo/tree/gh-pages/Function](https://github.com/prithvisekhar/VehicalDiagnosticAlgo/tree/gh-pages/Function)
  
 
