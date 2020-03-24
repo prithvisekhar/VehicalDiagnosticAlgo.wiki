@@ -31,9 +31,9 @@ Coding Standards.
  
 # Offline Setup
 
- - [ ] Downlode and install PyCharm Community
+ - [ ] Download and install PyCharm Community
  - [ ] Install the following packages as per the instruction in the following [link](https://www.jetbrains.com/help/pycharm/installing-uninstalling-and-upgrading-packages.html) .
- - [ ] For GIT integration follow this [link](https://www.youtube.com/watch?v=NhFRpFtiHec) .
+ - [ ] For GIT integration follow this [link](https://www.jetbrains.com/help/pycharm/set-up-a-git-repository.html) .
  - [ ] For the GIT make a checkout of this site : https://github.com/prithvisekhar/VehicalDiagnosticAlgo
 
 
