@@ -1,4 +1,5 @@
 # Basics of Machine Learning
+* Link to Resources - [https://docs.google.com/spreadsheets](https://docs.google.com/spreadsheets/d/1M_0CT-MMIQRMQidTHlw8kKAbTiHsEy1i7t04bFhVukM/edit?usp=sharing)
 ## What is machine learning?
 Machine learning is an application of artificial intelligence (AI) that provides systems the ability to automatically learn and improve from experience without being explicitly programmed.
 
